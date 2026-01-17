@@ -2,15 +2,15 @@
 
 A Streamlit-based web application for real-time image classification using MobileNetV2 and ImageNet labels. Includes an admin dashboard for monitoring predictions and validating model accuracy.
 
-## ✨ Features
+## Features
 
-- **🖼️ Image Classification**: Upload images or capture from webcam for real-time classification
-- **📊 Admin Dashboard**: Monitor predictions and model performance
-- **✅ Feedback System**: Admin validation of predictions with error tracking
-- **📈 Analytics**: View top predicted classes, common confusion patterns, and accuracy metrics
-- **🔐 Secure Access**: Admin authentication with credentials
+- ** Image Classification**: Upload images or capture from webcam for real-time classification
+- ** Admin Dashboard**: Monitor predictions and model performance
+- ** Feedback System**: Admin validation of predictions with error tracking
+- ** Analytics**: View top predicted classes, common confusion patterns, and accuracy metrics
+- ** Secure Access**: Admin authentication with credentials
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 reconnaissance/
@@ -25,7 +25,7 @@ reconnaissance/
 └── requirements.txt            # Python dependencies
 ```
 
-## 🚀 Installation
+##  Installation
 
 ### Prerequisites
 - Python 3.8+
@@ -54,7 +54,7 @@ reconnaissance/
    pip install streamlit tensorflow pillow pandas
    ```
 
-## 📖 Usage
+##  Usage
 
 ### Run the Main Application
 ```bash
@@ -73,9 +73,9 @@ Navigate to the **Admin_Monitoring** page in the Streamlit sidebar.
 - Password: `admin123`
 
 **Admin Functions:**
-- 📊 **Monitoring Tab**: View total predictions, accuracy rate, and prediction statistics
-- 🧪 **Model Testing Tab**: Test the model with custom images
-- ✅ **Feedback System**: Validate predictions and track errors
+-  **Monitoring Tab**: View total predictions, accuracy rate, and prediction statistics
+-  **Model Testing Tab**: Test the model with custom images
+-  **Feedback System**: Validate predictions and track errors
 
 ## 🔧 Configuration
 
@@ -92,7 +92,7 @@ The application uses:
 - **Input Size**: 224x224 pixels
 - **Labels**: 1000 ImageNet classes from [labels.txt](labels.txt)
 
-## 📋 API Reference
+##  API Reference
 
 ### `predict_image(img: Image.Image)`
 Predicts the class of an image and logs the prediction.
@@ -109,7 +109,7 @@ Updates the feedback for a prediction in logs.
 Validates admin credentials.
 - **Returns**: Boolean (True if credentials match)
 
-## 📊 Logging
+##  Logging
 
 All predictions are automatically logged in [data/logs.csv](data/logs.csv) with the following columns:
 - `id`: Unique prediction ID
@@ -134,22 +134,3 @@ All predictions are automatically logged in [data/logs.csv](data/logs.csv) with 
 - MobileNetV2 preprocessing is applied to all images
 - Logs are stored locally in CSV format
 
-## 🐛 Troubleshooting
-
-**Issue**: "No module named 'tensorflow'"
-- **Solution**: Run `pip install tensorflow`
-
-**Issue**: "No module named 'streamlit'"
-- **Solution**: Run `pip install streamlit`
-
-**Issue**: Image not loading
-- **Solution**: Ensure the image format is JPG, JPEG, or PNG
-
-## 📄 License
-
-This project uses pre-trained models from Keras/TensorFlow.
-
----
-
-**Author**: Built with Streamlit  
-**Last Updated**: January 2026
