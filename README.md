@@ -1,4 +1,4 @@
-# 🧠 Image Classifier - ImageNet
+#  Image Classifier - ImageNet
 
 A Streamlit-based web application for real-time image classification using MobileNetV2 and ImageNet labels. Includes an admin dashboard for monitoring predictions and validating model accuracy.
 
