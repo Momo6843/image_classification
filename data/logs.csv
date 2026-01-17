@@ -1,0 +1,3 @@
+id,timestamp,top1_class,top1_score,top2_class,top2_score,top3_class,top3_score,user_feedback,correct_class
+76f9de8e-7216-4689-8ced-f3c1b8cd78ac,2025-10-10T09:45:08.640564,Granny_Smith,0.38346645,banana,0.10882728,pomegranate,0.10252116,,
+c38622aa-4ceb-4a84-b936-51f8c2fee473,2025-10-10T10:42:34.645685,sports_car,0.6585202,convertible,0.19896181,car_wheel,0.030233473,,
